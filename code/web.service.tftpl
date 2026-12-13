@@ -1,0 +1,8 @@
+[Unit]
+After=network-online.target
+[Service]
+User=nobody
+ExecStart=/usr/bin/python3 /opt/web.py ${fid}
+Restart=always
+[Install]
+WantedBy=multi-user.target
